@@ -1,4 +1,4 @@
-{% set version = "2.8.1.0" %}
+{% set version = "2.9.0.5" %}
 
 {% set cuda_major = 0 %}  # [not cuda_compiler_version or cuda_compiler_version == "None"]
 {% set cuda_major = (cuda_compiler_version or "12.0").split(".")[0] | int %}  # [cuda_compiler_version and cuda_compiler_version != "None"]
@@ -9,12 +9,12 @@
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
 
-{% set sha = "46dd5562fd7cc27fe89d07fd95ca006891680e835a6a30ea60579fb01f274690" %}  # [linux64 and (cuda_compiler_version or "").startswith("12")]
-{% set sha = "d2f2237b8e9db63189de6862b47f93f4ae76954033de81bcc8f67ea80c022e94" %}  # [aarch64 and (cuda_compiler_version or "").startswith("12")]
-{% set sha = "62473d196a523887804d0e9b1fdc5adf3d31b32dc3d9416e0bb5420f60f3ace6" %}  # [win64 and (cuda_compiler_version or "").startswith("12")]
-{% set sha = "03051950d98911ce21d977fd7ef697b6ff963b885df8844a326e25b9d400ae7a" %}  # [linux64 and (cuda_compiler_version or "").startswith("13")]
-{% set sha = "55e85748c2046e06838a125bd9b311339752afd0dfb73906e34f12397aceb475" %}  # [aarch64 and (cuda_compiler_version or "").startswith("13")]
-{% set sha = "802f3b5dedc8f1d3e0eaa83e07d5ebdc0b93e8bc4a230a94a3bb124523f8b170" %}  # [win64 and (cuda_compiler_version or "").startswith("13")]
+{% set sha = "f2beabafdbc4e7a62d5aeaad959224d26c410d4c43ddc85c08dbaeac3e4437b7" %}  # [linux64 and (cuda_compiler_version or "").startswith("12")]
+{% set sha = "ae2d91ac86092a4f12414de5acbf662d850a1cfed6a478ed00ac4a32b682bf3c" %}  # [aarch64 and (cuda_compiler_version or "").startswith("12")]
+{% set sha = "e5a5c2d72b81b1fcb8dbf6ea88e67fad5234b7233c99bd7028df444a1ee47f0d" %}  # [win64 and (cuda_compiler_version or "").startswith("12")]
+{% set sha = "599abc0813f6df370142afab548bb221700b5556af43a5acaca54a7a6e9fcde3" %}  # [linux64 and (cuda_compiler_version or "").startswith("13")]
+{% set sha = "91c8931e6cc4caf0990f5f7a91fd50277bafa5288463074376c05eaa78622e48" %}  # [aarch64 and (cuda_compiler_version or "").startswith("13")]
+{% set sha = "583e235bda685445556ef567d6fead2ea8ce39d0629f3cdb0db3ccd40a39d49d" %}  # [win64 and (cuda_compiler_version or "").startswith("13")]
 
 package:
   name: cutensor
